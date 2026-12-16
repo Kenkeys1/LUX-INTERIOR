@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUX INTERIORS — Luxury Interiors, Stage Design, Wall Panels &amp; Custom Stickers</title>
+  <!-- Google Fonts for Classic & Modern Editorial Balance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 for Crisp Vector Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg-dark: #0a0a0a;
+      --bg-card: #141414;
+      --bg-light: #fafafa;
+      --bg-white: #ffffff;
+      --red-primary: #c8102e;
+      --red-hover: #9e0b22;
+      --black-ink: #111111;
+      --text-muted: #5c5c5c;
+      --text-light-muted: #b8b8b8;
+      --border-subtle: rgba(0, 0, 0, 0.09);
+      --border-dark: rgba(255, 255, 255, 0.14);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--black-ink);
+      background-color: var(--bg-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ================= TOP CALL & WHATSAPP BAR ================= */
+    .top-bar {
+      background: var(--bg-dark);
+      color: #e8e8e8;
+      font-size: 0.82rem;
+      padding: 0.45rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .top-bar-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .top-bar a {
+      color: #fff;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .top-bar a:hover {
+      color: var(--red-primary);
+    }
+
+    .top-bar i {
+      color: var(--red-primary);
+    }
+
+    /* ================= HEADER & 7-PAGE NAVIGATION ================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0 3.5%;
+      height: 84px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* Exact Uploaded Logo Lockup (Unaltered Image) */
+    .brand-logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .brand-logo-img {
+      height: 99px;
+      width: auto;
+      max-width: 240px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      list-style: none;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--black-ink);
+      cursor: pointer;
+      padding: 0.45rem 0.2rem;
+      border-bottom: 2px solid transparent;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .nav-item i {
+      color: var(--red-primary);
+      font-size: 0.84rem;
+    }
+
+    .nav-item:hover,
+    .nav-item.active {
+      color: var(--red-primary);
+      border-bottom-color: var(--red-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-shrink: 0;
+    }
+
+    .nav-cta {
+      background: var(--black-ink);
+      color: #fff;
+      border: none;
+      padding: 0.65rem 1.05rem;
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.82rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .nav-cta:hover {
+      background: var(--red-primary);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--black-ink);
+      cursor: pointer;
+    }
+
+    /* ================= MULTI-PAGE ENGINE ================= */
+    .page-section {
+      display: none;
+      animation: fadeInPage 0.45s ease forwards;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    @keyframes fadeInPage {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ================= SHARED BUTTONS & HEADINGS ================= */
+    .btn-red {
+      background: var(--red-primary);
+      color: #fff;
+      border: 1px solid var(--red-primary);
+      padding: 0.88rem 1.65rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .btn-red:hover {
+      background: var(--red-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-black {
+      background: var(--black-ink);
+      color: #fff;
+      border: 1px solid var(--black-ink);
+      padding: 0.88rem 1.65rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .btn-black:hover {
+      background: var(--red-primary);
+      border-color: var(--red-primary);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      padding: 0.88rem 1.65rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .btn-outline-light:hover {
+      background: #fff;
+      color: var(--black-ink);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 2.8rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .section-kicker {
+      color: var(--red-primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.5vw, 2.9rem);
+      font-weight: 600;
+      color: var(--black-ink);
+      line-height: 1.15;
+    }
+
+    /* ================= PAGE 1: HERO SLIDESHOW ================= */
+    .hero-slider {
+      position: relative;
+      height: 84vh;
+      min-height: 560px;
+      background: var(--bg-dark);
+      overflow: hidden;
+      color: #fff;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.85s ease, visibility 0.85s ease;
+      display: flex;
+      align-items: center;
+      padding: 0 7%;
+    }
+
+    .slide.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .slide-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.05);
+      transition: transform 6s ease;
+      filter: brightness(0.4);
+    }
+
+    .slide.active .slide-bg {
+      transform: scale(1);
+    }
+
+    .slide-content {
+      position: relative;
+      z-index: 2;
+      max-width: 740px;
+    }
+
+    .slide-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--red-primary);
+      color: #fff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.9rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .slide-content h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 4.8vw, 4.3rem);
+      font-weight: 600;
+      line-height: 1.08;
+      margin-bottom: 1.15rem;
+    }
+
+    .slide-content p {
+      font-size: 1.05rem;
+      color: #e4e4e4;
+      max-width: 600px;
+      margin-bottom: 1.9rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .slider-arrows {
+      position: absolute;
+      right: 6%;
+      bottom: 2.3rem;
+      z-index: 5;
+      display: flex;
+      gap: 0.7rem;
+    }
+
+    .slider-btn {
+      width: 46px;
+      height: 46px;
+      background: rgba(17, 17, 17, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: var(--transition);
+    }
+
+    .slider-btn:hover {
+      background: var(--red-primary);
+      border-color: var(--red-primary);
+    }
+
+    .slider-dots {
+      position: absolute;
+      left: 7%;
+      bottom: 2.6rem;
+      z-index: 5;
+      display: flex;
+      gap: 0.55rem;
+    }
+
+    .dot {
+      width: 32px;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.35);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .dot.active {
+      background: var(--red-primary);
+      width: 52px;
+    }
+
+    /* ================= CLICKABLE ICON CARDS HUB (7 PAGES ROUTER) ================= */
+    .quick-hub {
+      padding: 5rem 7%;
+      background: var(--bg-light);
+    }
+
+    .icon-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .icon-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-subtle);
+      padding: 2rem 1.7rem;
+      cursor: pointer;
+      position: relative;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .icon-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 4px;
+      background: var(--red-primary);
+      transition: var(--transition);
+    }
+
+    .icon-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.08);
+      border-color: var(--black-ink);
+    }
+
+    .icon-card:hover::after {
+      width: 100%;
+    }
+
+    .icon-circle {
+      width: 56px;
+      height: 56px;
+      background: var(--black-ink);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 1.3rem;
+      transition: var(--transition);
+    }
+
+    .icon-card:hover .icon-circle {
+      background: var(--red-primary);
+    }
+
+    .icon-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .icon-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .card-link-hint {
+      font-weight: 700;
+      font-size: 0.84rem;
+      color: var(--red-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    /* ================= DARK SHOWCASE STRIP ================= */
+    .featured-strip {
+      padding: 5rem 7%;
+      background: var(--bg-dark);
+      color: #fff;
+    }
+
+    .featured-strip .section-title {
+      color: #fff;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.6rem;
+    }
+
+    .showcase-item {
+      position: relative;
+      height: 340px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid var(--border-dark);
+    }
+
+    .showcase-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .showcase-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .showcase-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10, 10, 10, 0.93) 12%, rgba(10, 10, 10, 0.15) 72%);
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .showcase-overlay span {
+      color: var(--red-primary);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .showcase-overlay h4 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      margin-top: 0.25rem;
+    }
+
+    /* ================= SUB-PAGE BANNER ================= */
+    .page-banner {
+      background: var(--bg-dark);
+      color: #fff;
+      padding: 4.2rem 7%;
+      border-bottom: 4px solid var(--red-primary);
+    }
+
+    .page-banner h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4vw, 3.3rem);
+      margin-bottom: 0.55rem;
+    }
+
+    .page-banner p {
+      color: var(--text-light-muted);
+      max-width: 660px;
+    }
+
+    /* ================= CONTENT CONTAINERS FOR PAGES 2 - 7 ================= */
+    .content-wrap {
+      padding: 4.5rem 7%;
+    }
+
+    .cards-3-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .detail-card {
+      border: 1px solid var(--border-subtle);
+      background: #fff;
+      overflow: hidden;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .detail-card:hover {
+      border-color: var(--black-ink);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.07);
+    }
+
+    .detail-card img {
+      width: 100%;
+      height: 235px;
+      object-fit: cover;
+    }
+
+    .detail-card-body {
+      padding: 1.75rem;
+    }
+
+    .detail-card-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .detail-card-body p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 1rem;
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 0.9rem 0 1.4rem;
+    }
+
+    .check-list li {
+      font-size: 0.9rem;
+      color: var(--black-ink);
+      margin-bottom: 0.45rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .check-list li i {
+      color: var(--red-primary);
+    }
+
+    /* ================= PORTFOLIO FILTER & LIGHTBOX ================= */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2.3rem;
+    }
+
+    .filter-btn {
+      padding: 0.6rem 1.25rem;
+      background: var(--bg-light);
+      border: 1px solid var(--border-subtle);
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--black-ink);
+      color: #fff;
+      border-color: var(--black-ink);
+    }
+
+    .filter-btn.active {
+      background: var(--red-primary);
+      border-color: var(--red-primary);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery-card {
+      position: relative;
+      height: 300px;
+      overflow: hidden;
+      cursor: pointer;
+      background: #111;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.06);
+      opacity: 0.85;
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(10, 10, 10, 0.9);
+      color: #fff;
+      padding: 0.95rem 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .gallery-caption h4 {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+    }
+
+    .gallery-caption i {
+      color: var(--red-primary);
+    }
+
+    /* ================= CONTACT & BOOKING SPLIT ================= */
+    .contact-split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 3.2rem;
+    }
+
+    .info-list {
+      margin-top: 1.8rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.1rem;
+      background: var(--bg-light);
+      border-left: 3px solid var(--red-primary);
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    .info-row:hover {
+      background: #f0f0f0;
+    }
+
+    .info-row i {
+      font-size: 1.25rem;
+      color: var(--red-primary);
+    }
+
+    .booking-form {
+      background: var(--bg-dark);
+      color: #fff;
+      padding: 2.4rem;
+      border-top: 4px solid var(--red-primary);
+    }
+
+    .booking-form h3 {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .booking-form p {
+      color: var(--text-light-muted);
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.78rem 0.95rem;
+      background: #1b1b1b;
+      border: 1px solid #333;
+      color: #fff;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--red-primary);
+    }
+
+    .form-feedback {
+      margin-top: 1rem;
+      padding: 0.9rem;
+      background: rgba(200, 16, 46, 0.22);
+      border: 1px solid var(--red-primary);
+      color: #fff;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    /* ================= FLOATING CALL & WHATSAPP BUTTONS ================= */
+    .floating-contact {
+      position: fixed;
+      right: 1.4rem;
+      bottom: 1.4rem;
+      z-index: 1500;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .float-btn {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 1.35rem;
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+      transition: var(--transition);
+    }
+
+    .float-whatsapp {
+      background: #111111;
+      border: 2px solid var(--red-primary);
+    }
+
+    .float-whatsapp:hover {
+      background: var(--red-primary);
+      transform: scale(1.08);
+    }
+
+    .float-call {
+      background: var(--red-primary);
+    }
+
+    .float-call:hover {
+      background: var(--black-ink);
+      transform: scale(1.08);
+    }
+
+    /* ================= LIGHTBOX MODAL ================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.93);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      max-width: 900px;
+      width: 100%;
+      position: relative;
+      text-align: center;
+    }
+
+    .lightbox-inner img {
+      max-height: 75vh;
+      max-width: 100%;
+      border: 2px solid var(--red-primary);
+    }
+
+    .lightbox-title {
+      color: #fff;
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      margin-top: 1rem;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -2.5rem;
+      right: 0;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      background: #070707;
+      color: #ccc;
+      padding: 3.5rem 7% 2rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .footer-logo-img {
+      height: 62px;
+      width: auto;
+      max-width: 230px;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 6px 10px;
+      border-radius: 4px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .footer-links li {
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-links li:hover {
+      color: var(--red-primary);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border-dark);
+      padding-top: 1.4rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.84rem;
+      color: #888;
+    }
+
+    @media (max-width: 1120px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 84px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 1.4rem 6%;
+        border-bottom: 3px solid var(--red-primary);
+        align-items: flex-start;
+        gap: 0.8rem;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .mobile-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= TOP CALL & WHATSAPP BAR ================= -->
+  <div class="top-bar">
+    <span><i class="fa-solid fa-sparkles"></i> LUX INTERIORS — Interiors, Stage Design, Wall Panels &amp; Custom Stickers</span>
+    <div class="top-bar-links">
+      <a href="tel:+256733462531"><i class="fa-solid fa-phone"></i> Call: +256 733 462 531</a>
+      <a href="https://wa.me/256733462531" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp: +256 733 462 531</a>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & 7-PAGE ICON NAVIGATION ================= -->
+  <header>
+    <div class="brand-logo-wrap" onclick="navigateTo('home')" title="LUX INTERIORS Home">
+      <img src="IMG-20261216-WA0005.jpg" alt="LUX INTERIORS Logo" class="brand-logo-img" />
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li class="nav-item active" data-target="home" onclick="navigateTo('home')">
+        <i class="fa-solid fa-house"></i> Home
+      </li>
+      <li class="nav-item" data-target="interiors" onclick="navigateTo('interiors')">
+        <i class="fa-solid fa-couch"></i> Interiors
+      </li>
+      <li class="nav-item" data-target="stages" onclick="navigateTo('stages')">
+        <i class="fa-solid fa-masks-theater"></i> Stage Design
+      </li>
+      <li class="nav-item" data-target="panels" onclick="navigateTo('panels')">
+        <i class="fa-solid fa-border-all"></i> Wall Panels
+      </li>
+      <li class="nav-item" data-target="stickers" onclick="navigateTo('stickers')">
+        <i class="fa-solid fa-note-sticky"></i> Stickers &amp; Vinyl
+      </li>
+      <li class="nav-item" data-target="portfolio" onclick="navigateTo('portfolio')">
+        <i class="fa-solid fa-images"></i> Gallery
+      </li>
+      <li class="nav-item" data-target="contact" onclick="navigateTo('contact')">
+        <i class="fa-solid fa-calendar-check"></i> Contact
+      </li>
+    </ul>
+
+    <div class="header-actions">
+      <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20would%20like%20to%20inquire%20about%20a%20project." target="_blank" rel="noopener" class="nav-cta">
+        <i class="fa-brands fa-whatsapp"></i> Chat Now
+      </a>
+      <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================================================================
+       PAGE 1: LANDING PAGE (SLIDESHOW + 7 CLICKABLE ICON CARDS + WORK)
+       =================================================================== -->
+  <main id="page-home" class="page-section active">
+
+    <!-- Interactive Hero Slideshow -->
+    <section class="hero-slider">
+      <!-- Slide 1: Luxury Interiors -->
+      <div class="slide active">
+        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=80');"></div>
+        <div class="slide-content">
+          <span class="slide-badge"><i class="fa-solid fa-couch"></i> Luxury Interior Architecture</span>
+          <h1>Classic Spaces Crafted With Bold Precision</h1>
+          <p>From executive residences and modern kitchens to custom wall panels, stage backdrops, and architectural vinyl stickers — LUX INTERIORS transforms every surface.</p>
+          <div class="hero-actions">
+            <button class="btn-red" onclick="navigateTo('portfolio')">
+              <i class="fa-solid fa-images"></i> View Real Work
+            </button>
+            <a href="tel:+256733462531" class="btn-outline-light">
+              <i class="fa-solid fa-phone"></i> Call +256 733 462 531
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Stage Design & Backdrops -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=1800&q=80');"></div>
+        <div class="slide-content">
+          <span class="slide-badge"><i class="fa-solid fa-masks-theater"></i> Stage &amp; Backdrop Design</span>
+          <h1>Commanding Stage Views &amp; Event Architecture</h1>
+          <p>We engineer indoor stages, geometric illuminated backdrops, warm ambient lighting rigs, and stage carpets for events, churches, studios, and corporate halls.</p>
+          <div class="hero-actions">
+            <button class="btn-red" onclick="navigateTo('stages')">
+              <i class="fa-solid fa-arrow-right"></i> Explore Stage Design
+            </button>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20a%20stage%20design%20quote." target="_blank" rel="noopener" class="btn-outline-light">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp Quote
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: 3D Wall Panels & Custom Stickers -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80');"></div>
+        <div class="slide-content">
+          <span class="slide-badge"><i class="fa-solid fa-border-all"></i> Wall Panels &amp; Custom Stickers</span>
+          <h1>Fluted Panels, Cladding &amp; Precision Wall Stickers</h1>
+          <p>Upgrade plain walls into focal masterpieces using WPC fluted panels, 3D PVC boards, gold trim accents, frosted glass films, and bespoke wall decals.</p>
+          <div class="hero-actions">
+            <button class="btn-red" onclick="navigateTo('panels')">
+              <i class="fa-solid fa-layer-group"></i> Explore Wall Panels
+            </button>
+            <button class="btn-outline-light" onclick="navigateTo('stickers')">
+              <i class="fa-solid fa-note-sticky"></i> View Stickers &amp; Vinyl
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-dots" id="sliderDots">
+        <div class="dot active" onclick="goToSlide(0)"></div>
+        <div class="dot" onclick="goToSlide(1)"></div>
+        <div class="dot" onclick="goToSlide(2)"></div>
+      </div>
+
+      <div class="slider-arrows">
+        <button class="slider-btn" onclick="prevSlide()" aria-label="Previous Slide">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button class="slider-btn" onclick="nextSlide()" aria-label="Next Slide">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- Clickable Icon Cards Hub (Takes user directly to pages) -->
+    <section class="quick-hub">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Explore Our Departments</span>
+          <h2 class="section-title">Click Any Icon to Open Its Dedicated Page</h2>
+        </div>
+        <p style="color: var(--text-muted); max-width: 430px;">
+          Every department card below is clickable and opens its dedicated page with real project visuals, materials, and instant WhatsApp booking.
+        </p>
+      </div>
+
+      <div class="icon-cards-grid">
+        <div class="icon-card" onclick="navigateTo('interiors')">
+          <div>
+            <div class="icon-circle"><i class="fa-solid fa-couch"></i></div>
+            <h3>Interior Design</h3>
+            <p>Living rooms, master bedrooms, gypsum ceilings, and executive office transformations.</p>
+          </div>
+          <span class="card-link-hint">Open Interiors Page <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="icon-card" onclick="navigateTo('stages')">
+          <div>
+            <div class="icon-circle"><i class="fa-solid fa-masks-theater"></i></div>
+            <h3>Stage &amp; Backdrop Design</h3>
+            <p>Custom indoor stage views, geometric framing, stage lighting, and event setups.</p>
+          </div>
+          <span class="card-link-hint">Open Stage Design Page <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="icon-card" onclick="navigateTo('panels')">
+          <div>
+            <div class="icon-circle"><i class="fa-solid fa-border-all"></i></div>
+            <h3>3D &amp; Fluted Wall Panels</h3>
+            <p>WPC fluted slats, PVC marble sheets, acoustic wood panels, and TV feature walls.</p>
+          </div>
+          <span class="card-link-hint">Open Wall Panels Page <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="icon-card" onclick="navigateTo('stickers')">
+          <div>
+            <div class="icon-circle"><i class="fa-solid fa-note-sticky"></i></div>
+            <h3>Wall Stickers &amp; Vinyl</h3>
+            <p>3D wall decals, frosted office glass films, custom branding graphics, and metallic trims.</p>
+          </div>
+          <span class="card-link-hint">Open Stickers Page <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="icon-card" onclick="navigateTo('portfolio')">
+          <div>
+            <div class="icon-circle"><i class="fa-solid fa-images"></i></div>
+            <h3>Real Work Gallery</h3>
+            <p>Inspect completed photos across homes, stages, panel installations, and offices.</p>
+          </div>
+          <span class="card-link-hint">Open Gallery Page <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="icon-card" onclick="navigateTo('contact')">
+          <div>
+            <div class="icon-circle"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>Book &amp; Direct Call</h3>
+            <p>Reach us directly on +256 733 462 531 via Call or WhatsApp to schedule a site visit.</p>
+          </div>
+          <span class="card-link-hint">Open Contact Page <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work Strip -->
+    <section class="featured-strip">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Signature Craftsmanship</span>
+          <h2 class="section-title">Featured Projects Across Our Specialties</h2>
+        </div>
+        <button class="btn-red" onclick="navigateTo('portfolio')">
+          <i class="fa-solid fa-expand"></i> Open Full Work Gallery
+        </button>
+      </div>
+
+      <div class="showcase-grid">
+        <div class="showcase-item" onclick="navigateTo('stages')">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Illuminated Stage Backdrop" />
+          <div class="showcase-overlay">
+            <span>Stage Architecture</span>
+            <h4>Geometric Stage View &amp; Lighting</h4>
+          </div>
+        </div>
+
+        <div class="showcase-item" onclick="navigateTo('panels')">
+          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80" alt="Fluted Wall Panel TV Wall" />
+          <div class="showcase-overlay">
+            <span>Wall Paneling</span>
+            <h4>Fluted Timber &amp; Marble Feature Wall</h4>
+          </div>
+        </div>
+
+        <div class="showcase-item" onclick="navigateTo('interiors')">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Luxury Living Room" />
+          <div class="showcase-overlay">
+            <span>Full Interior</span>
+            <h4>Classic Crimson &amp; Noir Lounge</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       PAGE 2: INTERIOR DESIGN (RESIDENTIAL & COMMERCIAL)
+       =================================================================== -->
+  <section id="page-interiors" class="page-section">
+    <div class="page-banner">
+      <span class="section-kicker">Page 2 • Full Interior Architecture</span>
+      <h1>Residential &amp; Commercial Interior Design</h1>
+      <p>Complete turnkey styling from bare concrete to refined gypsum ceilings, custom furniture, and warm ambient lighting.</p>
+    </div>
+
+    <div class="content-wrap">
+      <div class="cards-3-grid">
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Living Room Interior" />
+          <div class="detail-card-body">
+            <h3>Living &amp; Dining Suites</h3>
+            <p>Balanced spatial layouts combining luxury seating, false ceilings, and statement chandeliers.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Custom gypsum ceiling &amp; warm cove LEDs</li>
+              <li><i class="fa-solid fa-check"></i> Bespoke TV media walls &amp; shelving</li>
+              <li><i class="fa-solid fa-check"></i> Curtain pelmets, rugs &amp; color curation</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20book%20Living%20Room%20Interior%20Design." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Modern Kitchen Design" />
+          <div class="detail-card-body">
+            <h3>Bespoke Kitchens &amp; Cabinetry</h3>
+            <p>High-gloss and matte architectural cabinetry built for clean aesthetics and everyday durability.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Quartz &amp; granite island countertops</li>
+              <li><i class="fa-solid fa-check"></i> Soft-close wardrobes &amp; pantry units</li>
+              <li><i class="fa-solid fa-check"></i> Under-cabinet task lighting</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20a%20quote%20for%20Kitchen%20Cabinetry." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="Executive Office Interior" />
+          <div class="detail-card-body">
+            <h3>Executive Offices &amp; Boutiques</h3>
+            <p>Prestigious reception lobbies, glass-partitioned offices, and retail showrooms.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Brand-aligned reception counters</li>
+              <li><i class="fa-solid fa-check"></i> Acoustic boardroom wall finishes</li>
+              <li><i class="fa-solid fa-check"></i> Showroom display lighting</li>
+            </ul>
+            <a href="tel:+256733462531" class="btn-black">
+              <i class="fa-solid fa-phone"></i> Call +256 733 462 531
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PAGE 3: STAGE DESIGN & BACKDROP VIEWS
+       =================================================================== -->
+  <section id="page-stages" class="page-section">
+    <div class="page-banner">
+      <span class="section-kicker">Page 3 • Stage &amp; Event Architecture</span>
+      <h1>Custom Stage Design &amp; Backdrop Views</h1>
+      <p>We design and build indoor stages, geometric thread &amp; lining backdrops, stage lighting, and carpeted platforms that look stunning on camera and live.</p>
+    </div>
+
+    <div class="content-wrap">
+      <div class="cards-3-grid">
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Concert and Event Stage" />
+          <div class="detail-card-body">
+            <h3>Indoor Stage Backdrops</h3>
+            <p>Layered black &amp; red/gold geometric frames, waveform striping, and textured stage backgrounds.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Custom wooden &amp; metal backdrop frames</li>
+              <li><i class="fa-solid fa-check"></i> Matte black &amp; velvet acoustic draping</li>
+              <li><i class="fa-solid fa-check"></i> Gold/red lining tape &amp; 3D dimensional boxes</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20a%20custom%20Stage%20Backdrop%20design." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Book Stage Design
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Stage Lighting Setup" />
+          <div class="detail-card-body">
+            <h3>Stage Lighting &amp; Ambience</h3>
+            <p>Warm hanging pendant bulbs, LED pixel bars, wash lights, and truss illumination engineered for depth.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Warm hanging &amp; accent bulb arrays</li>
+              <li><i class="fa-solid fa-check"></i> Stage wash &amp; spotlighting</li>
+              <li><i class="fa-solid fa-check"></i> Clean cable concealment &amp; rigging</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20inquire%20about%20Stage%20Lighting." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Inquire Lighting Setup
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Stage Flooring and Carpets" />
+          <div class="detail-card-body">
+            <h3>Stage Flooring, Carpets &amp; Studio Sets</h3>
+            <p>Finished stage platforms with maroon/black stage carpets, clean edge binding, and studio backdrop sets.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Heavy-duty stage carpets &amp; clean edging</li>
+              <li><i class="fa-solid fa-check"></i> Church, conference &amp; concert set builds</li>
+              <li><i class="fa-solid fa-check"></i> Fast on-site assembly &amp; finishing</li>
+            </ul>
+            <a href="tel:+256733462531" class="btn-black">
+              <i class="fa-solid fa-phone"></i> Call +256 733 462 531
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PAGE 4: WALL PANELS & ARCHITECTURAL CLADDING
+       =================================================================== -->
+  <section id="page-panels" class="page-section">
+    <div class="page-banner">
+      <span class="section-kicker">Page 4 • Wall Panels &amp; Surface Cladding</span>
+      <h1>WPC Fluted Panels, 3D Boards &amp; Marble Sheets</h1>
+      <p>Instant architectural texture and luxury without messy masonry. Installed cleanly across homes, stages, salons, and offices.</p>
+    </div>
+
+    <div class="content-wrap">
+      <div class="cards-3-grid">
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80" alt="WPC Fluted Wall Panels" />
+          <div class="detail-card-body">
+            <h3>WPC Fluted Slat Panels</h3>
+            <p>Vertical wood-plastic composite slats in charcoal black, walnut, teak, and rich accents.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Moisture-resistant &amp; durable</li>
+              <li><i class="fa-solid fa-check"></i> Ideal for TV walls, bedrooms &amp; stage pillars</li>
+              <li><i class="fa-solid fa-check"></i> Pairs seamlessly with hidden LED strips</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20prices%20for%20WPC%20Fluted%20Wall%20Panels." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Order / Quote Panels
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="UV PVC Marble Sheets" />
+          <div class="detail-card-body">
+            <h3>UV High-Gloss PVC Marble Sheets</h3>
+            <p>Mirror-finish stone-look wall boards in Nero Black, Carrara White, and dramatic dark veins.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Seamless large-format luxury stone look</li>
+              <li><i class="fa-solid fa-check"></i> Waterproof for bathrooms, kitchens &amp; lobbies</li>
+              <li><i class="fa-solid fa-check"></i> Installed cleanly with minimal disruption</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20UV%20PVC%20Marble%20Sheets." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Request Samples &amp; Quote
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80" alt="3D Geometric Wall Panels" />
+          <div class="detail-card-body">
+            <h3>3D Geometric &amp; Padded Acoustic Panels</h3>
+            <p>Sculpted 3D diamond/wave boards and plush upholstered panels for studios, lounges, and headboards.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Sound-absorbing acoustic comfort</li>
+              <li><i class="fa-solid fa-check"></i> Custom paintable or upholstered finishes</li>
+              <li><i class="fa-solid fa-check"></i> Metallic gold/red/black trim detailing</li>
+            </ul>
+            <a href="tel:+256733462531" class="btn-black">
+              <i class="fa-solid fa-phone"></i> Call +256 733 462 531
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PAGE 5: STICKERS, WALL DECALS & ARCHITECTURAL VINYL
+       =================================================================== -->
+  <section id="page-stickers" class="page-section">
+    <div class="page-banner">
+      <span class="section-kicker">Page 5 • Stickers, Decals &amp; Surface Vinyl</span>
+      <h1>3D Wall Stickers, Frosted Glass Films &amp; Custom Graphics</h1>
+      <p>Precision-cut vinyl stickers, peel-and-stick textured tiles, frosted office partitions, and custom brand lettering.</p>
+    </div>
+
+    <div class="content-wrap">
+      <div class="cards-3-grid">
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="3D Wall Stickers and Murals" />
+          <div class="detail-card-body">
+            <h3>3D Foam Brick &amp; Wallpaper Stickers</h3>
+            <p>Self-adhesive textured brick, marble, and geometric mural stickers for rapid room makeovers.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Peel-and-stick high-tack adhesive</li>
+              <li><i class="fa-solid fa-check"></i> Washable, waterproof &amp; easy to maintain</li>
+              <li><i class="fa-solid fa-check"></i> Perfect for bedrooms, salons &amp; cafés</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20order%203D%20Wall%20Stickers." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Order Wall Stickers
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Frosted Glass Window Stickers" />
+          <div class="detail-card-body">
+            <h3>Frosted Glass &amp; Window Privacy Films</h3>
+            <p>Elegant sandblasted-effect vinyl films with custom stripes or cut-out company logos for glass doors and offices.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Day-time privacy while keeping natural light</li>
+              <li><i class="fa-solid fa-check"></i> Precision plotter-cut stripes &amp; branding</li>
+              <li><i class="fa-solid fa-check"></i> Clean bubble-free installation</li>
+            </ul>
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20Frosted%20Glass%20Stickers%20for%20my%20office." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Book Glass Branding
+            </a>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Custom Stage and Wall Vinyl Stickers" />
+          <div class="detail-card-body">
+            <h3>Custom Vinyl Lettering &amp; Metallic Trims</h3>
+            <p>Gold, red &amp; black mirror-finish lining stickers, stage floor decals, wall quotes, and custom cut graphics.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Mirror gold, red &amp; matte black vinyls</li>
+              <li><i class="fa-solid fa-check"></i> Stage backdrop &amp; surface custom decals</li>
+              <li><i class="fa-solid fa-check"></i> Custom sizes prepared &amp; installed to order</li>
+            </ul>
+            <a href="tel:+256733462531" class="btn-black">
+              <i class="fa-solid fa-phone"></i> Call +256 733 462 531
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PAGE 6: INTERACTIVE WORK GALLERY (FILTERABLE + LIGHTBOX)
+       =================================================================== -->
+  <section id="page-portfolio" class="page-section">
+    <div class="page-banner">
+      <span class="section-kicker">Page 6 • Completed Work Showcase</span>
+      <h1>LUX INTERIORS Real Work Gallery</h1>
+      <p>Filter by specialty or click any photo to inspect our interior rooms, stage designs, wall panels, and sticker finishes full-screen.</p>
+    </div>
+
+    <div class="content-wrap">
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">All Work (8)</button>
+        <button class="filter-btn" onclick="filterGallery('interiors', this)">Interiors</button>
+        <button class="filter-btn" onclick="filterGallery('stages', this)">Stage Design</button>
+        <button class="filter-btn" onclick="filterGallery('panels', this)">Wall Panels</button>
+        <button class="filter-btn" onclick="filterGallery('stickers', this)">Stickers &amp; Glass</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-card" data-category="interiors" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Classic Monochrome Living Room" />
+          <div class="gallery-caption">
+            <h4>Monochrome Residence Lounge</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="stages" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Indoor Stage Lighting and Backdrop" />
+          <div class="gallery-caption">
+            <h4>Illuminated Concert &amp; Event Stage</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="panels" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80" alt="Fluted Wood Wall Paneling" />
+          <div class="gallery-caption">
+            <h4>Fluted Timber &amp; Marble TV Wall</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="stickers" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Frosted Office Glass Film" />
+          <div class="gallery-caption">
+            <h4>Frosted Glass Office Partition</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="interiors" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Obsidian Island Kitchen" />
+          <div class="gallery-caption">
+            <h4>Matte Black &amp; Marble Kitchen</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="stages" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Stage Lighting Rig" />
+          <div class="gallery-caption">
+            <h4>Warm Stage Backdrop &amp; Light Rig</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="panels" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Architectural Feature Wall" />
+          <div class="gallery-caption">
+            <h4>Framed Wall Cladding &amp; Lighting</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="stickers" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Studio Wall Graphics and Vinyl" />
+          <div class="gallery-caption">
+            <h4>Custom Studio Wall Decals &amp; Trim</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PAGE 7: ABOUT LUX INTERIORS, DIRECT CALL/WHATSAPP & BOOKING FORM
+       =================================================================== -->
+  <section id="page-contact" class="page-section">
+    <div class="page-banner">
+      <span class="section-kicker">Page 7 • Contact &amp; Site Visit Booking</span>
+      <h1>Work With LUX INTERIORS</h1>
+      <p>Call or WhatsApp us directly on <strong>+256 733 462 531</strong> or send your project details below for a fast quotation.</p>
+    </div>
+
+    <div class="content-wrap">
+      <div class="contact-split">
+        <div>
+          <span class="section-kicker">About LUX INTERIORS</span>
+          <h2 class="section-title" style="margin-bottom: 1rem;">Precision Design From Walls to Stages</h2>
+          <p style="color:var(--text-muted); margin-bottom:1.1rem;">
+            <strong>LUX INTERIORS</strong> specializes in transforming residential homes, commercial offices, and indoor event stages using signature red-and-black design discipline, WPC/3D wall panels, custom vinyl stickers, and architectural lighting.
+          </p>
+          <p style="color:var(--text-muted);">
+            Click either contact card below to call us immediately or open a direct WhatsApp chat with our team.
+          </p>
+
+          <div class="info-list">
+            <a href="tel:+256733462531" class="info-row">
+              <i class="fa-solid fa-phone-volume"></i>
+              <div>
+                <strong>Direct Phone Call (Tap to Call)</strong><br />
+                <span style="color:var(--red-primary); font-weight:700;">+256 733 462 531</span>
+              </div>
+            </a>
+
+            <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="info-row">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp Business Chat (Tap to Message)</strong><br />
+                <span style="color:var(--red-primary); font-weight:700;">+256 733 462 531</span>
+              </div>
+            </a>
+
+            <div class="info-row">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Service Coverage</strong><br />
+                <span style="color:var(--text-muted); font-size:0.9rem;">Kampala &amp; Nationwide On-Site Installations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-form" onsubmit="handleBookingSubmit(event)">
+          <h3>Request a Quote / Send to WhatsApp</h3>
+          <p>Fill out your details below to send your project brief straight to our WhatsApp (+256 733 462 531).</p>
+
+          <div class="form-group">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" placeholder="e.g. David Mukasa" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientPhone">Your Phone / WhatsApp Number</label>
+            <input type="tel" id="clientPhone" placeholder="e.g. +256 7XX XXX XXX" required />
+          </div>
+
+          <div class="form-group">
+            <label for="projectType">What Do You Need?</label>
+            <select id="projectType">
+              <option value="Full Room / Home Interior Design">Full Room / Home Interior Design</option>
+              <option value="Stage & Backdrop Design">Stage &amp; Backdrop Design</option>
+              <option value="3D / WPC Fluted Wall Panels">3D / WPC Fluted Wall Panels</option>
+              <option value="Wall Stickers / Frosted Glass Vinyl">Wall Stickers / Frosted Glass Vinyl</option>
+              <option value="Office / Commercial Fit-Out">Office / Commercial Fit-Out</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="projectNotes">Project Details &amp; Location</label>
+            <textarea id="projectNotes" rows="4" placeholder="Tell us about your wall size, stage dimensions, or room vision..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-red" style="width:100%; justify-content:center;">
+            <i class="fa-brands fa-whatsapp"></i> Send Request via WhatsApp
+          </button>
+
+          <div class="form-feedback" id="formFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FLOATING CALL & WHATSAPP BUTTONS ================= -->
+  <div class="floating-contact">
+    <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS!" target="_blank" rel="noopener" class="float-btn float-whatsapp" title="WhatsApp +256 733 462 531" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="tel:+256733462531" class="float-btn float-call" title="Call +256 733 462 531" aria-label="Call">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </div>
+
+  <!-- ================= FULLSCREEN PHOTO LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lightboxImg" src="" alt="Expanded Work View" />
+      <div class="lightbox-title" id="lightboxTitle"></div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <img src="IMG-20261216-WA0005.jpg" alt="LUX INTERIORS Logo" class="footer-logo-img" onclick="navigateTo('home')" style="cursor:pointer;" />
+        <p style="margin-top:0.9rem; font-size:0.88rem; color:#999;">
+          Luxury interior design, stage &amp; backdrop architecture, WPC wall panels, and custom vinyl stickers.
+        </p>
+      </div>
+
+      <div>
+        <h4 style="color:#fff; margin-bottom:0.9rem; font-family:var(--font-serif); font-size:1.25rem;">All 7 Website Pages</h4>
+        <ul class="footer-links">
+          <li onclick="navigateTo('home')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 1. Home Landing</li>
+          <li onclick="navigateTo('interiors')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 2. Interior Design</li>
+          <li onclick="navigateTo('stages')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 3. Stage Design</li>
+          <li onclick="navigateTo('panels')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 4. Wall Panels</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 style="color:#fff; margin-bottom:0.9rem; font-family:var(--font-serif); font-size:1.25rem;">More &amp; Direct Line</h4>
+        <ul class="footer-links">
+          <li onclick="navigateTo('stickers')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 5. Stickers &amp; Vinyl</li>
+          <li onclick="navigateTo('portfolio')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 6. Real Work Gallery</li>
+          <li onclick="navigateTo('contact')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 7. Contact &amp; Booking</li>
+          <li><a href="tel:+256733462531" style="color:#fff; text-decoration:none;"><i class="fa-solid fa-phone" style="color:var(--red-primary);"></i> +256 733 462 531</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 LUX INTERIORS. All rights reserved.</span>
+      <span>Calls &amp; WhatsApp: +256 733 462 531</span>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE JAVASCRIPT ================= -->
+  <script>
+    // 1. 7-Page Instant Navigation Controller
+    function navigateTo(pageId) {
+      document.querySelectorAll('.page-section').forEach(sec => {
+        sec.classList.remove('active');
+      });
+
+      const targetPage = document.getElementById('page-' + pageId);
+      if (targetPage) {
+        targetPage.classList.add('active');
+      }
+
+      document.querySelectorAll('.nav-item').forEach(item => {
+        item.classList.toggle('active', item.getAttribute('data-target') === pageId);
+      });
+
+      document.getElementById('navLinks').classList.remove('open');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    // 2. Hero Slideshow Logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    let slideInterval = setInterval(nextSlide, 5500);
+
+    function showSlide(index) {
+      currentSlide = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+      dots.forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+    }
+
+    function nextSlide() {
+      showSlide(currentSlide + 1);
+      resetTimer();
+    }
+
+    function prevSlide() {
+      showSlide(currentSlide - 1);
+      resetTimer();
+    }
+
+    function goToSlide(index) {
+      showSlide(index);
+      resetTimer();
+    }
+
+    function resetTimer() {
+      clearInterval(slideInterval);
+      slideInterval = setInterval(nextSlide, 5500);
+    }
+
+    // 3. Work Gallery Category Filter
+    function filterGallery(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.gallery-card').forEach(card => {
+        const cardCat = card.getAttribute('data-category');
+        card.style.display = (category === 'all' || cardCat === category) ? 'block' : 'none';
+      });
+    }
+
+    // 4. Fullscreen Lightbox Modal
+    function openLightbox(card) {
+      const img = card.querySelector('img');
+      const title = card.querySelector('h4').textContent;
+      document.getElementById('lightboxImg').src = img.src;
+      document.getElementById('lightboxTitle').textContent = title;
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function closeLightbox(event) {
+      if (event.target.id === 'lightbox' || event.target.closest('.lightbox-close')) {
+        document.getElementById('lightbox').classList.remove('open');
+      }
+    }
+
+    // 5. Direct WhatsApp Forwarding on Form Submit
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const category = document.getElementById('projectType').value;
+      const notes = document.getElementById('projectNotes').value.trim();
+      const feedback = document.getElementById('formFeedback');
+
+      const message = encodeURIComponent(
+        `Hello LUX INTERIORS,\nName: ${name}\nPhone: ${phone}\nService: ${category}\nDetails: ${notes}`
+      );
+
+      feedback.style.display = 'block';
+      feedback.innerHTML = `<i class="fa-solid fa-circle-check"></i> Opening WhatsApp to send your <strong>${category}</strong> request to <strong>+256 733 462 531</strong>...`;
+
+      window.open(`https://wa.me/256733462531?text=${message}`, '_blank', 'noopener');
+      event.target.reset();
+    }
+  </script>
+</body>
+</html>
