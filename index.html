@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LUX INTERIORS — Luxury Interiors, Stage Design, Wall Panels &amp; Custom Stickers</title>
+  <title>LUX INTERIORS — Stage Backdrops, 3D Wall Panels, Interiors &amp; Vinyl Stickers</title>
   <!-- Google Fonts for Classic & Modern Editorial Balance -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,10 +15,11 @@
     :root {
       --bg-dark: #0a0a0a;
       --bg-card: #141414;
-      --bg-light: #fafafa;
+      --bg-light: #f8f8f8;
       --bg-white: #ffffff;
       --red-primary: #c8102e;
       --red-hover: #9e0b22;
+      --gold-accent: #c9a227;
       --black-ink: #111111;
       --text-muted: #5c5c5c;
       --text-light-muted: #b8b8b8;
@@ -47,62 +48,22 @@
       overflow-x: hidden;
     }
 
-    /* ================= TOP CALL & WHATSAPP BAR ================= */
-    .top-bar {
-      background: var(--bg-dark);
-      color: #e8e8e8;
-      font-size: 0.82rem;
-      padding: 0.45rem 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      border-bottom: 1px solid var(--border-dark);
-    }
-
-    .top-bar-links {
-      display: flex;
-      align-items: center;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-    }
-
-    .top-bar a {
-      color: #fff;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-weight: 500;
-      transition: var(--transition);
-    }
-
-    .top-bar a:hover {
-      color: var(--red-primary);
-    }
-
-    .top-bar i {
-      color: var(--red-primary);
-    }
-
-    /* ================= HEADER & 7-PAGE NAVIGATION ================= */
+    /* ================= CLEAN WHITE HEADER & NAVIGATION ================= */
     header {
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(255, 255, 255, 0.98);
-      backdrop-filter: blur(10px);
+      background: #ffffff;
       border-bottom: 1px solid var(--border-subtle);
-      padding: 0 3.5%;
-      height: 84px;
+      padding: 0 4%;
+      height: 92px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
+      gap: 1rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
     }
 
-    /* Exact Uploaded Logo Lockup (Unaltered Image) */
     .brand-logo-wrap {
       display: inline-flex;
       align-items: center;
@@ -112,7 +73,7 @@
     }
 
     .brand-logo-img {
-      height: 99px;
+      height: 76px;
       width: auto;
       max-width: 240px;
       object-fit: contain;
@@ -122,19 +83,19 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1rem;
+      gap: 1.15rem;
       list-style: none;
     }
 
     .nav-item {
       display: flex;
       align-items: center;
-      gap: 0.35rem;
-      font-size: 0.83rem;
+      gap: 0.38rem;
+      font-size: 0.85rem;
       font-weight: 600;
       color: var(--black-ink);
       cursor: pointer;
-      padding: 0.45rem 0.2rem;
+      padding: 0.5rem 0.2rem;
       border-bottom: 2px solid transparent;
       transition: var(--transition);
       white-space: nowrap;
@@ -142,7 +103,7 @@
 
     .nav-item i {
       color: var(--red-primary);
-      font-size: 0.84rem;
+      font-size: 0.85rem;
     }
 
     .nav-item:hover,
@@ -154,7 +115,7 @@
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.65rem;
       flex-shrink: 0;
     }
 
@@ -162,10 +123,10 @@
       background: var(--black-ink);
       color: #fff;
       border: none;
-      padding: 0.65rem 1.05rem;
+      padding: 0.7rem 1.15rem;
       font-family: var(--font-sans);
       font-weight: 600;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -252,7 +213,7 @@
     .btn-outline-light {
       background: transparent;
       color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.7);
       padding: 0.88rem 1.65rem;
       font-weight: 600;
       font-size: 0.92rem;
@@ -296,10 +257,10 @@
       line-height: 1.15;
     }
 
-    /* ================= PAGE 1: HERO SLIDESHOW ================= */
+    /* ================= HERO SLIDESHOW ================= */
     .hero-slider {
       position: relative;
-      height: 84vh;
+      height: 82vh;
       min-height: 560px;
       background: var(--bg-dark);
       overflow: hidden;
@@ -329,7 +290,7 @@
       background-position: center;
       transform: scale(1.05);
       transition: transform 6s ease;
-      filter: brightness(0.4);
+      filter: brightness(0.45);
     }
 
     .slide.active .slide-bg {
@@ -339,7 +300,7 @@
     .slide-content {
       position: relative;
       z-index: 2;
-      max-width: 740px;
+      max-width: 760px;
     }
 
     .slide-badge {
@@ -352,7 +313,7 @@
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      padding: 0.4rem 0.9rem;
+      padding: 0.42rem 0.95rem;
       margin-bottom: 1.15rem;
     }
 
@@ -366,8 +327,8 @@
 
     .slide-content p {
       font-size: 1.05rem;
-      color: #e4e4e4;
-      max-width: 600px;
+      color: #e8e8e8;
+      max-width: 620px;
       margin-bottom: 1.9rem;
     }
 
@@ -426,7 +387,7 @@
       width: 52px;
     }
 
-    /* ================= CLICKABLE ICON CARDS HUB (7 PAGES ROUTER) ================= */
+    /* ================= CLICKABLE ICON CARDS HUB ================= */
     .quick-hub {
       padding: 5rem 7%;
       background: var(--bg-light);
@@ -568,6 +529,48 @@
       margin-top: 0.25rem;
     }
 
+    /* ================= MATERIALS & FINISHES STRIP ================= */
+    .materials-strip {
+      padding: 4.5rem 7%;
+      background: #fff;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .materials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .material-pill {
+      padding: 1.35rem 1rem;
+      background: var(--bg-light);
+      border: 1px solid var(--border-subtle);
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .material-pill:hover {
+      border-color: var(--red-primary);
+      transform: translateY(-3px);
+    }
+
+    .material-pill i {
+      font-size: 1.5rem;
+      color: var(--red-primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .material-pill h4 {
+      font-size: 0.95rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .material-pill span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
     /* ================= SUB-PAGE BANNER ================= */
     .page-banner {
       background: var(--bg-dark);
@@ -584,10 +587,10 @@
 
     .page-banner p {
       color: var(--text-light-muted);
-      max-width: 660px;
+      max-width: 680px;
     }
 
-    /* ================= CONTENT CONTAINERS FOR PAGES 2 - 7 ================= */
+    /* ================= CONTENT CONTAINERS ================= */
     .content-wrap {
       padding: 4.5rem 7%;
     }
@@ -615,7 +618,7 @@
 
     .detail-card img {
       width: 100%;
-      height: 235px;
+      height: 245px;
       object-fit: cover;
     }
 
@@ -973,7 +976,7 @@
       .nav-links {
         display: none;
         position: absolute;
-        top: 84px;
+        top: 92px;
         left: 0;
         right: 0;
         background: #fff;
@@ -994,16 +997,7 @@
 </head>
 <body>
 
-  <!-- ================= TOP CALL & WHATSAPP BAR ================= -->
-  <div class="top-bar">
-    <span><i class="fa-solid fa-sparkles"></i> LUX INTERIORS — Interiors, Stage Design, Wall Panels &amp; Custom Stickers</span>
-    <div class="top-bar-links">
-      <a href="tel:+256743462531"><i class="fa-solid fa-phone"></i> Call: +256 743 462 531</a>
-      <a href="https://wa.me/256743462531" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp: +256 743 462 531</a>
-    </div>
-  </div>
-
-  <!-- ================= HEADER & 7-PAGE ICON NAVIGATION ================= -->
+  <!-- ================= CLEAN WHITE HEADER & NAVIGATION ================= -->
   <header>
     <div class="brand-logo-wrap" onclick="navigateTo('home')" title="LUX INTERIORS Home">
       <img src="IMG-20261216-WA0005.jpg" alt="LUX INTERIORS Logo" class="brand-logo-img" />
@@ -1017,16 +1011,16 @@
         <i class="fa-solid fa-couch"></i> Interiors
       </li>
       <li class="nav-item" data-target="stages" onclick="navigateTo('stages')">
-        <i class="fa-solid fa-masks-theater"></i> Stage Design
+        <i class="fa-solid fa-masks-theater"></i> Stage Backdrops
       </li>
       <li class="nav-item" data-target="panels" onclick="navigateTo('panels')">
-        <i class="fa-solid fa-border-all"></i> Wall Panels
+        <i class="fa-solid fa-border-all"></i> 3D Wall Panels
       </li>
       <li class="nav-item" data-target="stickers" onclick="navigateTo('stickers')">
-        <i class="fa-solid fa-note-sticky"></i> Stickers &amp; Vinyl
+        <i class="fa-solid fa-note-sticky"></i> Stickers &amp; Trims
       </li>
       <li class="nav-item" data-target="portfolio" onclick="navigateTo('portfolio')">
-        <i class="fa-solid fa-images"></i> Gallery
+        <i class="fa-solid fa-images"></i> Portfolio
       </li>
       <li class="nav-item" data-target="contact" onclick="navigateTo('contact')">
         <i class="fa-solid fa-calendar-check"></i> Contact
@@ -1034,8 +1028,8 @@
     </ul>
 
     <div class="header-actions">
-      <a href="https://wa.me/256733462531?text=Hello%20LUX%20INTERIORS,%20I%20would%20like%20to%20inquire%20about%20a%20project." target="_blank" rel="noopener" class="nav-cta">
-        <i class="fa-brands fa-whatsapp"></i> Chat Now
+      <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20would%20like%20to%20inquire%20about%20a%20project." target="_blank" rel="noopener" class="nav-cta">
+        <i class="fa-brands fa-whatsapp"></i> +256 743 462 531
       </a>
       <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">
         <i class="fa-solid fa-bars"></i>
@@ -1044,22 +1038,22 @@
   </header>
 
   <!-- ===================================================================
-       PAGE 1: LANDING PAGE (SLIDESHOW + 7 CLICKABLE ICON CARDS + WORK)
+       HOME LANDING VIEW
        =================================================================== -->
   <main id="page-home" class="page-section active">
 
     <!-- Interactive Hero Slideshow -->
     <section class="hero-slider">
-      <!-- Slide 1: Luxury Interiors -->
+      <!-- Slide 1: Architectural & Illuminated Stage Backdrops -->
       <div class="slide active">
-        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=80');"></div>
+        <div class="slide-bg" style="background-image: url('podium design.jpg');"></div>
         <div class="slide-content">
-          <span class="slide-badge"><i class="fa-solid fa-couch"></i> Luxury Interior Architecture</span>
-          <h1>Classic Spaces Crafted With Bold Precision</h1>
-          <p>From executive residences and modern kitchens to custom wall panels, stage backdrops, and architectural vinyl stickers — LUX INTERIORS transforms every surface.</p>
+          <span class="slide-badge"><i class="fa-solid fa-lightbulb"></i> Stage Backdrops &amp; Warm Lighting</span>
+          <h1>Architectural Stage Views, Slatted Wings &amp; Warm Glow</h1>
+          <p>We craft dramatic indoor stage backgrounds using dark draping, warm backlit slats, illuminated podiums, diamond panels, and modern stage lighting.</p>
           <div class="hero-actions">
-            <button class="btn-red" onclick="navigateTo('portfolio')">
-              <i class="fa-solid fa-images"></i> View Real Work
+            <button class="btn-red" onclick="navigateTo('stages')">
+              <i class="fa-solid fa-masks-theater"></i> Explore Stage Designs
             </button>
             <a href="tel:+256743462531" class="btn-outline-light">
               <i class="fa-solid fa-phone"></i> Call +256 743 462 531
@@ -1068,37 +1062,37 @@
         </div>
       </div>
 
-      <!-- Slide 2: Stage Design & Backdrops -->
+      <!-- Slide 2: 3D & Fluted Wall Panels -->
       <div class="slide">
-        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=1800&q=80');"></div>
+        <div class="slide-bg" style="background-image: url('Panneau de lattes acoustiques en finition….jpg');"></div>
         <div class="slide-content">
-          <span class="slide-badge"><i class="fa-solid fa-masks-theater"></i> Stage &amp; Backdrop Design</span>
-          <h1>Commanding Stage Views &amp; Event Architecture</h1>
-          <p>We engineer indoor stages, geometric illuminated backdrops, warm ambient lighting rigs, and stage carpets for events, churches, studios, and corporate halls.</p>
+          <span class="slide-badge"><i class="fa-solid fa-border-all"></i> 3D &amp; Fluted Wall Panels</span>
+          <h1>Acoustic Slatted Walls, 3D Reliefs &amp; Linear LEDs</h1>
+          <p>Transform plain rooms and stages with black acoustic slats, faceted PVC 3D tiles, hexagon wall pieces, and recessed linear light strips.</p>
           <div class="hero-actions">
-            <button class="btn-red" onclick="navigateTo('stages')">
-              <i class="fa-solid fa-arrow-right"></i> Explore Stage Design
+            <button class="btn-red" onclick="navigateTo('panels')">
+              <i class="fa-solid fa-layer-group"></i> View Wall Panels
             </button>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20a%20stage%20design%20quote." target="_blank" rel="noopener" class="btn-outline-light">
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20a%20quote%20for%20wall%20panels." target="_blank" rel="noopener" class="btn-outline-light">
               <i class="fa-brands fa-whatsapp"></i> WhatsApp Quote
             </a>
           </div>
         </div>
       </div>
 
-      <!-- Slide 3: 3D Wall Panels & Custom Stickers -->
+      <!-- Slide 3: Gold Tape Lines, Cloth Lining & Wall Stickers -->
       <div class="slide">
-        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80');"></div>
+        <div class="slide-bg" style="background-image: url('Unieke wandpanelen voor een modern kantoor design.jpg');"></div>
         <div class="slide-content">
-          <span class="slide-badge"><i class="fa-solid fa-border-all"></i> Wall Panels &amp; Custom Stickers</span>
-          <h1>Fluted Panels, Cladding &amp; Precision Wall Stickers</h1>
-          <p>Upgrade plain walls into focal masterpieces using WPC fluted panels, 3D PVC boards, gold trim accents, frosted glass films, and bespoke wall decals.</p>
+          <span class="slide-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Interiors, Trim Lines &amp; Stickers</span>
+          <h1>Geometric Wall Lines, Draping &amp; Custom Finishes</h1>
+          <p>Elevated residential, event, and office interiors finished with angled wall trims, pleated head-table draping, 3D wall tiles, and bold branding graphics.</p>
           <div class="hero-actions">
-            <button class="btn-red" onclick="navigateTo('panels')">
-              <i class="fa-solid fa-layer-group"></i> Explore Wall Panels
+            <button class="btn-red" onclick="navigateTo('stickers')">
+              <i class="fa-solid fa-note-sticky"></i> View Stickers &amp; Trims
             </button>
-            <button class="btn-outline-light" onclick="navigateTo('stickers')">
-              <i class="fa-solid fa-note-sticky"></i> View Stickers &amp; Vinyl
+            <button class="btn-outline-light" onclick="navigateTo('interiors')">
+              <i class="fa-solid fa-couch"></i> Explore Interiors
             </button>
           </div>
         </div>
@@ -1120,71 +1114,113 @@
       </div>
     </section>
 
-    <!-- Clickable Icon Cards Hub (Takes user directly to pages) -->
+    <!-- Clickable Specialties Hub -->
     <section class="quick-hub">
       <div class="section-header">
         <div>
-          <span class="section-kicker">Explore Our Departments</span>
-          <h2 class="section-title">Click Any Icon to Open Its Dedicated Page</h2>
+          <span class="section-kicker">Our Craft</span>
+          <h2 class="section-title">Explore What We Build &amp; Install</h2>
         </div>
-        <p style="color: var(--text-muted); max-width: 430px;">
-          Every department card below is clickable and opens its dedicated page with real project visuals, materials, and instant WhatsApp booking.
+        <p style="color: var(--text-muted); max-width: 440px;">
+          Select any specialty below to view finished inspiration, materials we use, and direct booking on +256 743 462 531.
         </p>
       </div>
 
       <div class="icon-cards-grid">
-        <div class="icon-card" onclick="navigateTo('interiors')">
-          <div>
-            <div class="icon-circle"><i class="fa-solid fa-couch"></i></div>
-            <h3>Interior Design</h3>
-            <p>Living rooms, master bedrooms, gypsum ceilings, and executive office transformations.</p>
-          </div>
-          <span class="card-link-hint">Open Interiors Page <i class="fa-solid fa-arrow-right"></i></span>
-        </div>
-
         <div class="icon-card" onclick="navigateTo('stages')">
           <div>
             <div class="icon-circle"><i class="fa-solid fa-masks-theater"></i></div>
-            <h3>Stage &amp; Backdrop Design</h3>
-            <p>Custom indoor stage views, geometric framing, stage lighting, and event setups.</p>
+            <h3>Stage Backdrops &amp; Lighting</h3>
+            <p>Illuminated podiums, warm backlit slats, diamond wall geometry, stage risers, and event screens.</p>
           </div>
-          <span class="card-link-hint">Open Stage Design Page <i class="fa-solid fa-arrow-right"></i></span>
+          <span class="card-link-hint">View Stage Work <i class="fa-solid fa-arrow-right"></i></span>
         </div>
 
         <div class="icon-card" onclick="navigateTo('panels')">
           <div>
             <div class="icon-circle"><i class="fa-solid fa-border-all"></i></div>
             <h3>3D &amp; Fluted Wall Panels</h3>
-            <p>WPC fluted slats, PVC marble sheets, acoustic wood panels, and TV feature walls.</p>
+            <p>Faceted PVC 3D tiles, multi-tone fluted wall slats, hexagon wall candy pieces, and linear LEDs.</p>
           </div>
-          <span class="card-link-hint">Open Wall Panels Page <i class="fa-solid fa-arrow-right"></i></span>
+          <span class="card-link-hint">View Wall Panels <i class="fa-solid fa-arrow-right"></i></span>
         </div>
 
         <div class="icon-card" onclick="navigateTo('stickers')">
           <div>
             <div class="icon-circle"><i class="fa-solid fa-note-sticky"></i></div>
-            <h3>Wall Stickers &amp; Vinyl</h3>
-            <p>3D wall decals, frosted office glass films, custom branding graphics, and metallic trims.</p>
+            <h3>Stickers, Gold Tape &amp; Trims</h3>
+            <p>3D wall stickers, metallic &amp; geometric trim lines, stage branding graphics, and custom finishes.</p>
           </div>
-          <span class="card-link-hint">Open Stickers Page <i class="fa-solid fa-arrow-right"></i></span>
+          <span class="card-link-hint">View Stickers &amp; Trims <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="icon-card" onclick="navigateTo('interiors')">
+          <div>
+            <div class="icon-circle"><i class="fa-solid fa-couch"></i></div>
+            <h3>Interiors &amp; Cloth Lining</h3>
+            <p>Pleated navy &amp; white head-table backdrops, acoustic lounge walls, coffered ceilings, and sconces.</p>
+          </div>
+          <span class="card-link-hint">View Interiors <i class="fa-solid fa-arrow-right"></i></span>
         </div>
 
         <div class="icon-card" onclick="navigateTo('portfolio')">
           <div>
             <div class="icon-circle"><i class="fa-solid fa-images"></i></div>
-            <h3>Real Work Gallery</h3>
-            <p>Inspect completed photos across homes, stages, panel installations, and offices.</p>
+            <h3>Completed Portfolio</h3>
+            <p>Filterable gallery of stages, podiums, fluted panels, hexagon tiles, trim lines, and draping.</p>
           </div>
-          <span class="card-link-hint">Open Gallery Page <i class="fa-solid fa-arrow-right"></i></span>
+          <span class="card-link-hint">Open Portfolio <i class="fa-solid fa-arrow-right"></i></span>
         </div>
 
         <div class="icon-card" onclick="navigateTo('contact')">
           <div>
             <div class="icon-circle"><i class="fa-solid fa-calendar-check"></i></div>
-            <h3>Book &amp; Direct Call</h3>
-            <p>Reach us directly on +256 733 462 531 via Call or WhatsApp to schedule a site visit.</p>
+            <h3>Book a Site Visit</h3>
+            <p>Call or WhatsApp +256 743 462 531 directly to plan your stage, wall panel, or room makeover.</p>
           </div>
-          <span class="card-link-hint">Open Contact Page <i class="fa-solid fa-arrow-right"></i></span>
+          <span class="card-link-hint">Contact Us <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials We Use Strip -->
+    <section class="materials-strip">
+      <div class="section-header" style="margin-bottom: 2rem;">
+        <div>
+          <span class="section-kicker">Materials &amp; Finishes</span>
+          <h2 class="section-title">Signature Details That Define Our Look</h2>
+        </div>
+      </div>
+      <div class="materials-grid">
+        <div class="material-pill">
+          <i class="fa-solid fa-cubes"></i>
+          <h4>PVC 3D Panels</h4>
+          <span>Faceted black, white &amp; gold tiles</span>
+        </div>
+        <div class="material-pill">
+          <i class="fa-solid fa-grip-lines-vertical"></i>
+          <h4>Fluted Slats</h4>
+          <span>Wood, charcoal, cream &amp; grey</span>
+        </div>
+        <div class="material-pill">
+          <i class="fa-solid fa-hexagon-nodes"></i>
+          <h4>Hexagon Tiles</h4>
+          <span>Raised modular wall geometry</span>
+        </div>
+        <div class="material-pill">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h4>Warm &amp; Linear Glow</h4>
+          <span>Backlit slats &amp; ceiling coves</span>
+        </div>
+        <div class="material-pill">
+          <i class="fa-solid fa-swatchbook"></i>
+          <h4>Draping &amp; Cloth</h4>
+          <span>Pleated backdrops &amp; risers</span>
+        </div>
+        <div class="material-pill">
+          <i class="fa-solid fa-ruler-combined"></i>
+          <h4>Trim Lines &amp; Graphics</h4>
+          <span>Angled wall strips &amp; stage signs</span>
         </div>
       </div>
     </section>
@@ -1193,36 +1229,36 @@
     <section class="featured-strip">
       <div class="section-header">
         <div>
-          <span class="section-kicker">Signature Craftsmanship</span>
-          <h2 class="section-title">Featured Projects Across Our Specialties</h2>
+          <span class="section-kicker">Featured Highlights</span>
+          <h2 class="section-title">Recent Stage &amp; Interior Inspiration</h2>
         </div>
         <button class="btn-red" onclick="navigateTo('portfolio')">
-          <i class="fa-solid fa-expand"></i> Open Full Work Gallery
+          <i class="fa-solid fa-expand"></i> View Full Portfolio
         </button>
       </div>
 
       <div class="showcase-grid">
         <div class="showcase-item" onclick="navigateTo('stages')">
-          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Illuminated Stage Backdrop" />
+          <img src="podium design.jpg" alt="Illuminated Stage Podium and Warm Slatted Backdrop" />
           <div class="showcase-overlay">
-            <span>Stage Architecture</span>
-            <h4>Geometric Stage View &amp; Lighting</h4>
+            <span>Stage &amp; Podium</span>
+            <h4>Warm Backlit Slats &amp; Illuminated Cross</h4>
           </div>
         </div>
 
         <div class="showcase-item" onclick="navigateTo('panels')">
-          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80" alt="Fluted Wall Panel TV Wall" />
+          <img src="Panneau de lattes acoustiques en finition….jpg" alt="Black Acoustic Slatted Wall and Ceiling with Linear Lights" />
           <div class="showcase-overlay">
-            <span>Wall Paneling</span>
-            <h4>Fluted Timber &amp; Marble Feature Wall</h4>
+            <span>Acoustic Slats &amp; LEDs</span>
+            <h4>Black Slat Wall &amp; Linear Lighting</h4>
           </div>
         </div>
 
         <div class="showcase-item" onclick="navigateTo('interiors')">
-          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Luxury Living Room" />
+          <img src="Navy backdrop for your head table.jpg" alt="Navy and White Pleated Draping Backdrop" />
           <div class="showcase-overlay">
-            <span>Full Interior</span>
-            <h4>Classic Crimson &amp; Noir Lounge</h4>
+            <span>Draping &amp; Interiors</span>
+            <h4>Navy &amp; White Pleated Backdrop</h4>
           </div>
         </div>
       </div>
@@ -1230,58 +1266,58 @@
   </main>
 
   <!-- ===================================================================
-       PAGE 2: INTERIOR DESIGN (RESIDENTIAL & COMMERCIAL)
+       INTERIORS & CLOTH LINING
        =================================================================== -->
   <section id="page-interiors" class="page-section">
     <div class="page-banner">
-      <span class="section-kicker">Page 2 • Full Interior Architecture</span>
-      <h1>Residential &amp; Commercial Interior Design</h1>
-      <p>Complete turnkey styling from bare concrete to refined gypsum ceilings, custom furniture, and warm ambient lighting.</p>
+      <span class="section-kicker">Interiors &amp; Cloth Lining</span>
+      <h1>Draped Backdrops, Acoustic Lounges &amp; Ceiling Glow</h1>
+      <p>Turnkey event, residential, and commercial interiors combining pleated draping, acoustic slatted lounges, coffered ceiling lighting, and clean geometric trims.</p>
     </div>
 
     <div class="content-wrap">
       <div class="cards-3-grid">
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Living Room Interior" />
+          <img src="Navy backdrop for your head table.jpg" alt="Navy and White Pleated Draping Backdrop" />
           <div class="detail-card-body">
-            <h3>Living &amp; Dining Suites</h3>
-            <p>Balanced spatial layouts combining luxury seating, false ceilings, and statement chandeliers.</p>
+            <h3>Head-Table &amp; Event Draping</h3>
+            <p>Crisp pleated fabric backdrops and tailored skirting designed for banquets, galas, halls, and formal gatherings.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Custom gypsum ceiling &amp; warm cove LEDs</li>
-              <li><i class="fa-solid fa-check"></i> Bespoke TV media walls &amp; shelving</li>
-              <li><i class="fa-solid fa-check"></i> Curtain pelmets, rugs &amp; color curation</li>
+              <li><i class="fa-solid fa-check"></i> Deep navy &amp; ivory pleated curtain layers</li>
+              <li><i class="fa-solid fa-check"></i> Tailored dark table &amp; riser skirting</li>
+              <li><i class="fa-solid fa-check"></i> Warm uplighting &amp; chandelier harmony</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20book%20Living%20Room%20Interior%20Design." target="_blank" rel="noopener" class="btn-red">
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20book%20Head-Table%20and%20Event%20Draping." target="_blank" rel="noopener" class="btn-red">
               <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Modern Kitchen Design" />
+          <img src="Panneau de lattes acoustiques en finition….jpg" alt="Black Slatted Lounge Wall and Ceiling with Linear Lights" />
           <div class="detail-card-body">
-            <h3>Bespoke Kitchens &amp; Cabinetry</h3>
-            <p>High-gloss and matte architectural cabinetry built for clean aesthetics and everyday durability.</p>
+            <h3>Acoustic Slats &amp; Lounge Styling</h3>
+            <p>Bold black slatted walls extending onto ceilings with crisp linear light channels for modern lounges and studios.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Quartz &amp; granite island countertops</li>
-              <li><i class="fa-solid fa-check"></i> Soft-close wardrobes &amp; pantry units</li>
-              <li><i class="fa-solid fa-check"></i> Under-cabinet task lighting</li>
+              <li><i class="fa-solid fa-check"></i> Continuous wall-to-ceiling slat lines</li>
+              <li><i class="fa-solid fa-check"></i> Recessed white &amp; warm linear light strips</li>
+              <li><i class="fa-solid fa-check"></i> Paired cleanly with soft seating &amp; rugs</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20a%20quote%20for%20Kitchen%20Cabinetry." target="_blank" rel="noopener" class="btn-red">
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20an%20acoustic%20slat%20lounge%20design." target="_blank" rel="noopener" class="btn-red">
               <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="Executive Office Interior" />
+          <img src="stage design.jpg" alt="Coffered Ceiling and Diamond Feature Walls" />
           <div class="detail-card-body">
-            <h3>Executive Offices &amp; Boutiques</h3>
-            <p>Prestigious reception lobbies, glass-partitioned offices, and retail showrooms.</p>
+            <h3>Coffered Ceilings &amp; Feature Halls</h3>
+            <p>Layered ceiling coves, circular recessed lights, and symmetrical diamond wall accents for large halls and sanctuaries.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Brand-aligned reception counters</li>
-              <li><i class="fa-solid fa-check"></i> Acoustic boardroom wall finishes</li>
-              <li><i class="fa-solid fa-check"></i> Showroom display lighting</li>
+              <li><i class="fa-solid fa-check"></i> Multi-tier backlit ceiling coffers</li>
+              <li><i class="fa-solid fa-check"></i> Symmetrical geometric side panels</li>
+              <li><i class="fa-solid fa-check"></i> Polished flooring &amp; balanced spotlights</li>
             </ul>
             <a href="tel:+256743462531" class="btn-black">
               <i class="fa-solid fa-phone"></i> Call +256 743 462 531
@@ -1293,58 +1329,58 @@
   </section>
 
   <!-- ===================================================================
-       PAGE 3: STAGE DESIGN & BACKDROP VIEWS
+       STAGE BACKDROPS & LIGHTING
        =================================================================== -->
   <section id="page-stages" class="page-section">
     <div class="page-banner">
-      <span class="section-kicker">Page 3 • Stage &amp; Event Architecture</span>
-      <h1>Custom Stage Design &amp; Backdrop Views</h1>
-      <p>We design and build indoor stages, geometric thread &amp; lining backdrops, stage lighting, and carpeted platforms that look stunning on camera and live.</p>
+      <span class="section-kicker">Stage Backdrops &amp; Lighting</span>
+      <h1>Illuminated Podiums, Slatted Wings &amp; Event Stages</h1>
+      <p>Custom indoor stage views crafted with warm backlit slats, illuminated podiums, diamond wall frames, carpeted risers, and wide event displays.</p>
     </div>
 
     <div class="content-wrap">
       <div class="cards-3-grid">
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Concert and Event Stage" />
+          <img src="podium design.jpg" alt="Warm Backlit Slatted Stage and Podium" />
           <div class="detail-card-body">
-            <h3>Indoor Stage Backdrops</h3>
-            <p>Layered black &amp; red/gold geometric frames, waveform striping, and textured stage backgrounds.</p>
+            <h3>Warm Backlit Slats &amp; Podiums</h3>
+            <p>Architectural stage wings with warm amber backlighting, fluted podium frontals, illuminated center emblem, and step lighting.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Custom wooden &amp; metal backdrop frames</li>
-              <li><i class="fa-solid fa-check"></i> Matte black &amp; velvet acoustic draping</li>
-              <li><i class="fa-solid fa-check"></i> Gold/red lining tape &amp; 3D dimensional boxes</li>
+              <li><i class="fa-solid fa-check"></i> Warm amber edge &amp; step illumination</li>
+              <li><i class="fa-solid fa-check"></i> Slatted podium &amp; matching side wings</li>
+              <li><i class="fa-solid fa-check"></i> Clean dark draping &amp; indoor greenery</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20a%20custom%20Stage%20Backdrop%20design." target="_blank" rel="noopener" class="btn-red">
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20a%20podium%20and%20warm%20slatted%20stage%20design." target="_blank" rel="noopener" class="btn-red">
               <i class="fa-brands fa-whatsapp"></i> Book Stage Design
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Stage Lighting Setup" />
+          <img src="stage design.jpg" alt="Diamond Geometric Stage Backdrop with Coffered Ceiling" />
           <div class="detail-card-body">
-            <h3>Stage Lighting &amp; Ambience</h3>
-            <p>Warm hanging pendant bulbs, LED pixel bars, wash lights, and truss illumination engineered for depth.</p>
+            <h3>Diamond Accent &amp; Coffered Stages</h3>
+            <p>High-contrast black stage centers framed by slatted pillars, diamond clusters, lectern accents, and bright ceiling coves.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Warm hanging &amp; accent bulb arrays</li>
-              <li><i class="fa-solid fa-check"></i> Stage wash &amp; spotlighting</li>
-              <li><i class="fa-solid fa-check"></i> Clean cable concealment &amp; rigging</li>
+              <li><i class="fa-solid fa-check"></i> Diamond wall modules &amp; vertical slats</li>
+              <li><i class="fa-solid fa-check"></i> Wide tiered stage platform with glow trim</li>
+              <li><i class="fa-solid fa-check"></i> Balanced podium &amp; side-table layout</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20inquire%20about%20Stage%20Lighting." target="_blank" rel="noopener" class="btn-red">
-              <i class="fa-brands fa-whatsapp"></i> Inquire Lighting Setup
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20a%20diamond%20geometric%20stage%20backdrop." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Book Stage Backdrop
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Stage Flooring and Carpets" />
+          <img src="Mount Zion (Morehouse) church, Lusaka Zambia_.jpg" alt="Wide Conference Stage with Screen and Floor Monitors" />
           <div class="detail-card-body">
-            <h3>Stage Flooring, Carpets &amp; Studio Sets</h3>
-            <p>Finished stage platforms with maroon/black stage carpets, clean edge binding, and studio backdrop sets.</p>
+            <h3>Conference Stages, Risers &amp; Screens</h3>
+            <p>Full-width auditorium and conference stages featuring dark risers, floor stage monitors, accent spots, and clean screen framing.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Heavy-duty stage carpets &amp; clean edging</li>
-              <li><i class="fa-solid fa-check"></i> Church, conference &amp; concert set builds</li>
-              <li><i class="fa-solid fa-check"></i> Fast on-site assembly &amp; finishing</li>
+              <li><i class="fa-solid fa-check"></i> Stepped risers &amp; durable carpet finish</li>
+              <li><i class="fa-solid fa-check"></i> Floor wash lights &amp; wedge monitor layout</li>
+              <li><i class="fa-solid fa-check"></i> Bold main &amp; side screen presentation</li>
             </ul>
             <a href="tel:+256743462531" class="btn-black">
               <i class="fa-solid fa-phone"></i> Call +256 743 462 531
@@ -1356,58 +1392,58 @@
   </section>
 
   <!-- ===================================================================
-       PAGE 4: WALL PANELS & ARCHITECTURAL CLADDING
+       3D & FLUTED WALL PANELS
        =================================================================== -->
   <section id="page-panels" class="page-section">
     <div class="page-banner">
-      <span class="section-kicker">Page 4 • Wall Panels &amp; Surface Cladding</span>
-      <h1>WPC Fluted Panels, 3D Boards &amp; Marble Sheets</h1>
-      <p>Instant architectural texture and luxury without messy masonry. Installed cleanly across homes, stages, salons, and offices.</p>
+      <span class="section-kicker">3D &amp; Fluted Wall Panels</span>
+      <h1>Faceted 3D Tiles, Fluted Slats &amp; Hexagon Panels</h1>
+      <p>Upgrade indoor rooms, TV walls, offices, and stage backgrounds with sculpted 3D panels, multi-finish fluted slats, and modular hexagons.</p>
     </div>
 
     <div class="content-wrap">
       <div class="cards-3-grid">
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80" alt="WPC Fluted Wall Panels" />
+          <img src="Fluted wall panel.jpg" alt="Multi-Color Fluted Wall Panels" />
           <div class="detail-card-body">
-            <h3>WPC Fluted Slat Panels</h3>
-            <p>Vertical wood-plastic composite slats in charcoal black, walnut, teak, and rich accents.</p>
+            <h3>Fluted Wall Slats in Multiple Tones</h3>
+            <p>Vertical grooved wall panels in charcoal, cream, warm wood, tan, brown, and grey for striped or single-tone walls.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Moisture-resistant &amp; durable</li>
-              <li><i class="fa-solid fa-check"></i> Ideal for TV walls, bedrooms &amp; stage pillars</li>
-              <li><i class="fa-solid fa-check"></i> Pairs seamlessly with hidden LED strips</li>
+              <li><i class="fa-solid fa-check"></i> Rich vertical rib texture &amp; shadow lines</li>
+              <li><i class="fa-solid fa-check"></i> Mix-and-match or uniform color blocks</li>
+              <li><i class="fa-solid fa-check"></i> Ideal for feature walls, stages &amp; lobbies</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20prices%20for%20WPC%20Fluted%20Wall%20Panels." target="_blank" rel="noopener" class="btn-red">
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20prices%20for%20Fluted%20Wall%20Panels." target="_blank" rel="noopener" class="btn-red">
               <i class="fa-brands fa-whatsapp"></i> Order / Quote Panels
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="UV PVC Marble Sheets" />
+          <img src="pvc 3d wall panels.jpg" alt="Assorted Faceted PVC 3D Wall Panels" />
           <div class="detail-card-body">
-            <h3>UV High-Gloss PVC Marble Sheets</h3>
-            <p>Mirror-finish stone-look wall boards in Nero Black, Carrara White, and dramatic dark veins.</p>
+            <h3>Faceted PVC 3D Relief Panels</h3>
+            <p>Geometric pyramid, diamond, and ribbed 3D panels in matte black, white, silver, gold, marble-look, and wood finishes.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Seamless large-format luxury stone look</li>
-              <li><i class="fa-solid fa-check"></i> Waterproof for bathrooms, kitchens &amp; lobbies</li>
-              <li><i class="fa-solid fa-check"></i> Installed cleanly with minimal disruption</li>
+              <li><i class="fa-solid fa-check"></i> Crisp 3D facets that catch directional light</li>
+              <li><i class="fa-solid fa-check"></i> Metallic gold, silver, black &amp; marble options</li>
+              <li><i class="fa-solid fa-check"></i> Lightweight modular squares for fast fitting</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20UV%20PVC%20Marble%20Sheets." target="_blank" rel="noopener" class="btn-red">
-              <i class="fa-brands fa-whatsapp"></i> Request Samples &amp; Quote
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20PVC%203D%20Wall%20Panels." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Request Samples
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80" alt="3D Geometric Wall Panels" />
+          <img src="Hexagonal Wall Candy Design.jpg" alt="3D Hexagon Wall Tiles" />
           <div class="detail-card-body">
-            <h3>3D Geometric &amp; Padded Acoustic Panels</h3>
-            <p>Sculpted 3D diamond/wave boards and plush upholstered panels for studios, lounges, and headboards.</p>
+            <h3>3D Hexagon Wall Tiles</h3>
+            <p>Layered hexagonal wall pieces with dark beveled edges that create dynamic honeycomb relief across modern walls.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Sound-absorbing acoustic comfort</li>
-              <li><i class="fa-solid fa-check"></i> Custom paintable or upholstered finishes</li>
-              <li><i class="fa-solid fa-check"></i> Metallic gold/red/black trim detailing</li>
+              <li><i class="fa-solid fa-check"></i> Staggered depth with dark edge contrast</li>
+              <li><i class="fa-solid fa-check"></i> Clean matte finish with subtle grain</li>
+              <li><i class="fa-solid fa-check"></i> Great for studios, bedrooms &amp; feature walls</li>
             </ul>
             <a href="tel:+256743462531" class="btn-black">
               <i class="fa-solid fa-phone"></i> Call +256 743 462 531
@@ -1419,58 +1455,58 @@
   </section>
 
   <!-- ===================================================================
-       PAGE 5: STICKERS, WALL DECALS & ARCHITECTURAL VINYL
+       STICKERS, GOLD TAPE LINES & VINYL
        =================================================================== -->
   <section id="page-stickers" class="page-section">
     <div class="page-banner">
-      <span class="section-kicker">Page 5 • Stickers, Decals &amp; Surface Vinyl</span>
-      <h1>3D Wall Stickers, Frosted Glass Films &amp; Custom Graphics</h1>
-      <p>Precision-cut vinyl stickers, peel-and-stick textured tiles, frosted office partitions, and custom brand lettering.</p>
+      <span class="section-kicker">Stickers, Gold Tape &amp; Trims</span>
+      <h1>Geometric Wall Lines, Peel-and-Stick 3D &amp; Graphics</h1>
+      <p>Creative surface styling using angled wall trim lines, peel-and-stick 3D panels, and bold event &amp; brand visual layouts.</p>
     </div>
 
     <div class="content-wrap">
       <div class="cards-3-grid">
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="3D Wall Stickers and Murals" />
+          <img src="Unieke wandpanelen voor een modern kantoor design.jpg" alt="Angled Geometric Trim Lines on Dark Wall" />
           <div class="detail-card-body">
-            <h3>3D Foam Brick &amp; Wallpaper Stickers</h3>
-            <p>Self-adhesive textured brick, marble, and geometric mural stickers for rapid room makeovers.</p>
+            <h3>Angled Geometric Trim Lines</h3>
+            <p>Crisp diagonal and perpendicular trim strips dividing rich dark walls into bold architectural blocks.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Peel-and-stick high-tack adhesive</li>
-              <li><i class="fa-solid fa-check"></i> Washable, waterproof &amp; easy to maintain</li>
-              <li><i class="fa-solid fa-check"></i> Perfect for bedrooms, salons &amp; cafés</li>
+              <li><i class="fa-solid fa-check"></i> Sharp geometric grid &amp; diagonal divisions</li>
+              <li><i class="fa-solid fa-check"></i> Warm light-toned trim against deep wall color</li>
+              <li><i class="fa-solid fa-check"></i> Tailored neatly around AC units &amp; fixtures</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20order%203D%20Wall%20Stickers." target="_blank" rel="noopener" class="btn-red">
-              <i class="fa-brands fa-whatsapp"></i> Order Wall Stickers
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20geometric%20wall%20trim%20lines." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Quote Trim Lines
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Frosted Glass Window Stickers" />
+          <img src="Panel decorativo 3D de PVC en la CDMX, dale un toque moderno a tus paredes o techos,fácil instalació.jpg" alt="Matte Black Faceted 3D Wall Panel" />
           <div class="detail-card-body">
-            <h3>Frosted Glass &amp; Window Privacy Films</h3>
-            <p>Elegant sandblasted-effect vinyl films with custom stripes or cut-out company logos for glass doors and offices.</p>
+            <h3>Peel &amp; Mount 3D Faceted Tiles</h3>
+            <p>Sculpted matte-black geometric panels that bring strong light-and-shadow depth without heavy renovation.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Day-time privacy while keeping natural light</li>
-              <li><i class="fa-solid fa-check"></i> Precision plotter-cut stripes &amp; branding</li>
-              <li><i class="fa-solid fa-check"></i> Clean bubble-free installation</li>
+              <li><i class="fa-solid fa-check"></i> Deep angular facets &amp; clean joints</li>
+              <li><i class="fa-solid fa-check"></i> Suitable for walls &amp; ceiling accents</li>
+              <li><i class="fa-solid fa-check"></i> Easy installation &amp; quick room impact</li>
             </ul>
-            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20need%20Frosted%20Glass%20Stickers%20for%20my%20office." target="_blank" rel="noopener" class="btn-red">
-              <i class="fa-brands fa-whatsapp"></i> Book Glass Branding
+            <a href="https://wa.me/256743462531?text=Hello%20LUX%20INTERIORS,%20I%20want%20to%20order%203D%20wall%20panels." target="_blank" rel="noopener" class="btn-red">
+              <i class="fa-brands fa-whatsapp"></i> Order 3D Panels
             </a>
           </div>
         </div>
 
         <div class="detail-card">
-          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Custom Stage and Wall Vinyl Stickers" />
+          <img src="Mount Zion (Morehouse) church, Lusaka Zambia_.jpg" alt="Bold Wide Stage Branding and Graphic Backdrop" />
           <div class="detail-card-body">
-            <h3>Custom Vinyl Lettering &amp; Metallic Trims</h3>
-            <p>Gold, red &amp; black mirror-finish lining stickers, stage floor decals, wall quotes, and custom cut graphics.</p>
+            <h3>Stage Banners, Badges &amp; Graphics</h3>
+            <p>High-visibility stage graphics, directional chevrons, and bold brand emblems set against clean dark backgrounds.</p>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i> Mirror gold, red &amp; matte black vinyls</li>
-              <li><i class="fa-solid fa-check"></i> Stage backdrop &amp; surface custom decals</li>
-              <li><i class="fa-solid fa-check"></i> Custom sizes prepared &amp; installed to order</li>
+              <li><i class="fa-solid fa-check"></i> Clear central &amp; side visual hierarchy</li>
+              <li><i class="fa-solid fa-check"></i> Red, white &amp; charcoal graphic contrast</li>
+              <li><i class="fa-solid fa-check"></i> Built to stand out from the back row</li>
             </ul>
             <a href="tel:+256743462531" class="btn-black">
               <i class="fa-solid fa-phone"></i> Call +256 743 462 531
@@ -1482,85 +1518,101 @@
   </section>
 
   <!-- ===================================================================
-       PAGE 6: INTERACTIVE WORK GALLERY (FILTERABLE + LIGHTBOX)
+       PORTFOLIO GALLERY (FILTERABLE + LIGHTBOX)
        =================================================================== -->
   <section id="page-portfolio" class="page-section">
     <div class="page-banner">
-      <span class="section-kicker">Page 6 • Completed Work Showcase</span>
-      <h1>LUX INTERIORS Real Work Gallery</h1>
-      <p>Filter by specialty or click any photo to inspect our interior rooms, stage designs, wall panels, and sticker finishes full-screen.</p>
+      <span class="section-kicker">Portfolio</span>
+      <h1>Stage Backdrops, Wall Panels &amp; Interior Work</h1>
+      <p>Filter by category or click any photo to view it full-screen.</p>
     </div>
 
     <div class="content-wrap">
       <div class="filter-bar">
-        <button class="filter-btn active" onclick="filterGallery('all', this)">All Work (8)</button>
-        <button class="filter-btn" onclick="filterGallery('interiors', this)">Interiors</button>
-        <button class="filter-btn" onclick="filterGallery('stages', this)">Stage Design</button>
-        <button class="filter-btn" onclick="filterGallery('panels', this)">Wall Panels</button>
-        <button class="filter-btn" onclick="filterGallery('stickers', this)">Stickers &amp; Glass</button>
+        <button class="filter-btn active" onclick="filterGallery('all', this)">All Work</button>
+        <button class="filter-btn" onclick="filterGallery('stages', this)">Stage Backdrops</button>
+        <button class="filter-btn" onclick="filterGallery('panels', this)">3D Wall Panels</button>
+        <button class="filter-btn" onclick="filterGallery('stickers', this)">Gold Tape &amp; Stickers</button>
+        <button class="filter-btn" onclick="filterGallery('interiors', this)">Interiors &amp; Cloth Lining</button>
       </div>
 
       <div class="gallery-grid" id="galleryGrid">
-        <div class="gallery-card" data-category="interiors" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Classic Monochrome Living Room" />
+        <div class="gallery-card" data-category="stages" onclick="openLightbox(this)">
+          <img src="podium design.jpg" alt="Warm Backlit Slatted Stage and Podium" />
           <div class="gallery-caption">
-            <h4>Monochrome Residence Lounge</h4>
+            <h4>Warm Slatted Stage &amp; Podium</h4>
             <i class="fa-solid fa-expand"></i>
           </div>
         </div>
 
         <div class="gallery-card" data-category="stages" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80" alt="Indoor Stage Lighting and Backdrop" />
+          <img src="stage design.jpg" alt="Diamond Geometric Stage with Coffered Ceiling" />
           <div class="gallery-caption">
-            <h4>Illuminated Concert &amp; Event Stage</h4>
-            <i class="fa-solid fa-expand"></i>
-          </div>
-        </div>
-
-        <div class="gallery-card" data-category="panels" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80" alt="Fluted Wood Wall Paneling" />
-          <div class="gallery-caption">
-            <h4>Fluted Timber &amp; Marble TV Wall</h4>
-            <i class="fa-solid fa-expand"></i>
-          </div>
-        </div>
-
-        <div class="gallery-card" data-category="stickers" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Frosted Office Glass Film" />
-          <div class="gallery-caption">
-            <h4>Frosted Glass Office Partition</h4>
-            <i class="fa-solid fa-expand"></i>
-          </div>
-        </div>
-
-        <div class="gallery-card" data-category="interiors" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Obsidian Island Kitchen" />
-          <div class="gallery-caption">
-            <h4>Matte Black &amp; Marble Kitchen</h4>
+            <h4>Diamond &amp; Coffered Stage View</h4>
             <i class="fa-solid fa-expand"></i>
           </div>
         </div>
 
         <div class="gallery-card" data-category="stages" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Stage Lighting Rig" />
+          <img src="Mount Zion (Morehouse) church, Lusaka Zambia_.jpg" alt="Wide Stage Setup with Risers and Monitors" />
           <div class="gallery-caption">
-            <h4>Warm Stage Backdrop &amp; Light Rig</h4>
+            <h4>Wide Stage &amp; Riser Setup</h4>
             <i class="fa-solid fa-expand"></i>
           </div>
         </div>
 
         <div class="gallery-card" data-category="panels" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" alt="Architectural Feature Wall" />
+          <img src="Fluted wall panel.jpg" alt="Multi-Tone Fluted Wall Panels" />
           <div class="gallery-caption">
-            <h4>Framed Wall Cladding &amp; Lighting</h4>
+            <h4>Multi-Tone Fluted Wall Panels</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="panels" onclick="openLightbox(this)">
+          <img src="pvc 3d wall panels.jpg" alt="Assorted 3D PVC Wall Panels" />
+          <div class="gallery-caption">
+            <h4>Faceted PVC 3D Wall Tiles</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="panels" onclick="openLightbox(this)">
+          <img src="Hexagonal Wall Candy Design.jpg" alt="Hexagon 3D Wall Tiles" />
+          <div class="gallery-caption">
+            <h4>3D Hexagon Wall Tiles</h4>
             <i class="fa-solid fa-expand"></i>
           </div>
         </div>
 
         <div class="gallery-card" data-category="stickers" onclick="openLightbox(this)">
-          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Studio Wall Graphics and Vinyl" />
+          <img src="Unieke wandpanelen voor een modern kantoor design.jpg" alt="Angled Geometric Wall Trim Lines" />
           <div class="gallery-caption">
-            <h4>Custom Studio Wall Decals &amp; Trim</h4>
+            <h4>Angled Geometric Trim Lines</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="stickers" onclick="openLightbox(this)">
+          <img src="Panel decorativo 3D de PVC en la CDMX, dale un toque moderno a tus paredes o techos,fácil instalació.jpg" alt="Matte Black Faceted 3D Wall Panel" />
+          <div class="gallery-caption">
+            <h4>Matte Black 3D Faceted Panel</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="interiors" onclick="openLightbox(this)">
+          <img src="Navy backdrop for your head table.jpg" alt="Navy and White Pleated Draping" />
+          <div class="gallery-caption">
+            <h4>Navy &amp; White Pleated Draping</h4>
+            <i class="fa-solid fa-expand"></i>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-category="interiors" onclick="openLightbox(this)">
+          <img src="Panneau de lattes acoustiques en finition….jpg" alt="Black Acoustic Slat Wall and Ceiling with Linear Lights" />
+          <div class="gallery-caption">
+            <h4>Acoustic Slats &amp; Linear Glow</h4>
             <i class="fa-solid fa-expand"></i>
           </div>
         </div>
@@ -1569,13 +1621,13 @@
   </section>
 
   <!-- ===================================================================
-       PAGE 7: ABOUT LUX INTERIORS, DIRECT CALL/WHATSAPP & BOOKING FORM
+       CONTACT & BOOKING
        =================================================================== -->
   <section id="page-contact" class="page-section">
     <div class="page-banner">
-      <span class="section-kicker">Page 7 • Contact &amp; Site Visit Booking</span>
-      <h1>Work With LUX INTERIORS</h1>
-      <p>Call or WhatsApp us directly on <strong>+256 743 462 531</strong> or send your project details below for a fast quotation.</p>
+      <span class="section-kicker">Get in Touch</span>
+      <h1>Book a Consultation With LUX INTERIORS</h1>
+      <p>Call or WhatsApp us directly on <strong>+256 743 462 531</strong> or send your project details below for a quick quote.</p>
     </div>
 
     <div class="content-wrap">
@@ -1584,10 +1636,10 @@
           <span class="section-kicker">About LUX INTERIORS</span>
           <h2 class="section-title" style="margin-bottom: 1rem;">Precision Design From Walls to Stages</h2>
           <p style="color:var(--text-muted); margin-bottom:1.1rem;">
-            <strong>LUX INTERIORS</strong> specializes in transforming residential homes, commercial offices, and indoor event stages using signature red-and-black design discipline, WPC/3D wall panels, custom vinyl stickers, and architectural lighting.
+            <strong>LUX INTERIORS</strong> transforms indoor stages, homes, and offices using pleated draping, warm backlit slats, illuminated podiums, fluted &amp; 3D wall panels, hexagon tiles, and geometric trim lines.
           </p>
           <p style="color:var(--text-muted);">
-            Click either contact card below to call us immediately or open a direct WhatsApp chat with our team.
+            Tap either card below to call us directly or start a WhatsApp chat right away.
           </p>
 
           <div class="info-list">
@@ -1618,8 +1670,8 @@
         </div>
 
         <form class="booking-form" onsubmit="handleBookingSubmit(event)">
-          <h3>Request a Quote / Send to WhatsApp</h3>
-          <p>Fill out your details below to send your project brief straight to our WhatsApp (+256 743 462 531).</p>
+          <h3>Request a Quote via WhatsApp</h3>
+          <p>Fill out your project details below to send them straight to +256 743 462 531.</p>
 
           <div class="form-group">
             <label for="clientName">Your Name</label>
@@ -1634,17 +1686,17 @@
           <div class="form-group">
             <label for="projectType">What Do You Need?</label>
             <select id="projectType">
-              <option value="Full Room / Home Interior Design">Full Room / Home Interior Design</option>
-              <option value="Stage & Backdrop Design">Stage &amp; Backdrop Design</option>
-              <option value="3D / WPC Fluted Wall Panels">3D / WPC Fluted Wall Panels</option>
-              <option value="Wall Stickers / Frosted Glass Vinyl">Wall Stickers / Frosted Glass Vinyl</option>
+              <option value="Stage Backdrop (Slats, Podium & Warm Lighting)">Stage Backdrop (Slats, Podium &amp; Warm Lighting)</option>
+              <option value="3D / Fluted / Hexagon Wall Panels">3D / Fluted / Hexagon Wall Panels</option>
+              <option value="Wall Stickers / Trim Lines / Stage Graphics">Wall Stickers / Trim Lines / Stage Graphics</option>
+              <option value="Full Room Interior & Draping">Full Room Interior &amp; Draping</option>
               <option value="Office / Commercial Fit-Out">Office / Commercial Fit-Out</option>
             </select>
           </div>
 
           <div class="form-group">
             <label for="projectNotes">Project Details &amp; Location</label>
-            <textarea id="projectNotes" rows="4" placeholder="Tell us about your wall size, stage dimensions, or room vision..." required></textarea>
+            <textarea id="projectNotes" rows="4" placeholder="Tell us about your stage size, wall panels, lighting, or room vision..." required></textarea>
           </div>
 
           <button type="submit" class="btn-red" style="width:100%; justify-content:center;">
@@ -1678,46 +1730,46 @@
     </div>
   </div>
 
-  <!-- ================= FOOTER ================= -->
+  <!-- ================= CLEAN CLIENT-FACING FOOTER ================= -->
   <footer>
     <div class="footer-grid">
       <div>
         <img src="IMG-20261216-WA0005.jpg" alt="LUX INTERIORS Logo" class="footer-logo-img" onclick="navigateTo('home')" style="cursor:pointer;" />
         <p style="margin-top:0.9rem; font-size:0.88rem; color:#999;">
-          Luxury interior design, stage &amp; backdrop architecture, WPC wall panels, and custom vinyl stickers.
+          Stage backdrops, warm lighting, fluted &amp; 3D wall panels, hexagon tiles, cloth draping, and geometric trim lines.
         </p>
       </div>
 
       <div>
-        <h4 style="color:#fff; margin-bottom:0.9rem; font-family:var(--font-serif); font-size:1.25rem;">All 7 Website Pages</h4>
+        <h4 style="color:#fff; margin-bottom:0.9rem; font-family:var(--font-serif); font-size:1.25rem;">Services</h4>
         <ul class="footer-links">
-          <li onclick="navigateTo('home')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 1. Home Landing</li>
-          <li onclick="navigateTo('interiors')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 2. Interior Design</li>
-          <li onclick="navigateTo('stages')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 3. Stage Design</li>
-          <li onclick="navigateTo('panels')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 4. Wall Panels</li>
+          <li onclick="navigateTo('stages')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> Stage Backdrops &amp; Lighting</li>
+          <li onclick="navigateTo('panels')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 3D &amp; Fluted Wall Panels</li>
+          <li onclick="navigateTo('stickers')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> Stickers &amp; Gold Tape Lines</li>
+          <li onclick="navigateTo('interiors')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> Interiors &amp; Cloth Lining</li>
         </ul>
       </div>
 
       <div>
-        <h4 style="color:#fff; margin-bottom:0.9rem; font-family:var(--font-serif); font-size:1.25rem;">More &amp; Direct Line</h4>
+        <h4 style="color:#fff; margin-bottom:0.9rem; font-family:var(--font-serif); font-size:1.25rem;">Connect</h4>
         <ul class="footer-links">
-          <li onclick="navigateTo('stickers')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 5. Stickers &amp; Vinyl</li>
-          <li onclick="navigateTo('portfolio')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 6. Real Work Gallery</li>
-          <li onclick="navigateTo('contact')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> 7. Contact &amp; Booking</li>
-          <li><a href="tel:+256733462531" style="color:#fff; text-decoration:none;"><i class="fa-solid fa-phone" style="color:var(--red-primary);"></i> +256 733 462 531</a></li>
+          <li onclick="navigateTo('portfolio')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> View Portfolio</li>
+          <li onclick="navigateTo('contact')"><i class="fa-solid fa-chevron-right" style="color:var(--red-primary); font-size:0.72rem;"></i> Book a Consultation</li>
+          <li><a href="tel:+256743462531" style="color:#fff; text-decoration:none;"><i class="fa-solid fa-phone" style="color:var(--red-primary);"></i> +256 743 462 531</a></li>
+          <li><a href="https://wa.me/256743462531" target="_blank" rel="noopener" style="color:#fff; text-decoration:none;"><i class="fa-brands fa-whatsapp" style="color:var(--red-primary);"></i> WhatsApp Chat</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <span>&copy; 2026 LUX INTERIORS. All rights reserved.</span>
-      <span>Calls &amp; WhatsApp: +256 733 462 531</span>
+      <span>Calls &amp; WhatsApp: +256 743 462 531</span>
     </div>
   </footer>
 
   <!-- ================= INTERACTIVE JAVASCRIPT ================= -->
   <script>
-    // 1. 7-Page Instant Navigation Controller
+    // 1. Multi-Page Instant Navigation Controller
     function navigateTo(pageId) {
       document.querySelectorAll('.page-section').forEach(sec => {
         sec.classList.remove('active');
@@ -1772,7 +1824,7 @@
       slideInterval = setInterval(nextSlide, 5500);
     }
 
-    // 3. Work Gallery Category Filter
+    // 3. Portfolio Category Filter
     function filterGallery(category, btn) {
       document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -1812,7 +1864,7 @@
       );
 
       feedback.style.display = 'block';
-      feedback.innerHTML = `<i class="fa-solid fa-circle-check"></i> Opening WhatsApp to send your <strong>${category}</strong> request to <strong>+256 733 462 531</strong>...`;
+      feedback.innerHTML = `<i class="fa-solid fa-circle-check"></i> Opening WhatsApp to send your <strong>${category}</strong> request to <strong>+256 743 462 531</strong>...`;
 
       window.open(`https://wa.me/256743462531?text=${message}`, '_blank', 'noopener');
       event.target.reset();
